@@ -1,0 +1,44 @@
+segment,segment_key,bundesland,nuts1,contracts_expiring_2027_2028,ending_2027,ending_2028,contracts_with_published_value,median_contract_value_eur
+Entsorgung,entsorgung,Bayern,DE2,118,48,70,25,453676
+Entsorgung,entsorgung,Baden-Württemberg,DE1,114,49,65,23,502003
+Entsorgung,entsorgung,Nordrhein-Westfalen,DEA,101,51,50,17,489060
+Entsorgung,entsorgung,Niedersachsen,DE9,55,29,26,23,487743
+Entsorgung,entsorgung,Rheinland-Pfalz,DEB,47,23,24,9,554813
+Entsorgung,entsorgung,Hessen,DE7,46,19,27,11,1763949
+Entsorgung,entsorgung,Sachsen-Anhalt,DEE,31,6,25,6,613634
+Entsorgung,entsorgung,Berlin,DE3,28,14,14,1,7982988
+Entsorgung,entsorgung,Sachsen,DED,26,11,15,8,619685
+Entsorgung,entsorgung,Thüringen,DEG,19,11,8,8,564950
+Entsorgung,entsorgung,Brandenburg,DE4,18,10,8,7,434894
+Entsorgung,entsorgung,Schleswig-Holstein,DEF,15,6,9,2,332045
+Entsorgung,entsorgung,Hamburg,DE6,15,6,9,7,27387
+Entsorgung,entsorgung,Saarland,DEC,10,7,3,2,268025
+Gebäudereinigung,reinigung,Nordrhein-Westfalen,DEA,211,84,127,88,493158
+Gebäudereinigung,reinigung,Hessen,DE7,206,124,82,38,321062
+Gebäudereinigung,reinigung,Bayern,DE2,195,99,96,94,487818
+Gebäudereinigung,reinigung,Niedersachsen,DE9,128,62,66,75,317181
+Gebäudereinigung,reinigung,Baden-Württemberg,DE1,96,43,53,32,423810
+Gebäudereinigung,reinigung,Berlin,DE3,84,21,63,45,879897
+Gebäudereinigung,reinigung,Thüringen,DEG,73,28,45,50,217084
+Gebäudereinigung,reinigung,Sachsen-Anhalt,DEE,70,30,40,43,254146
+Gebäudereinigung,reinigung,Sachsen,DED,62,32,30,16,318670
+Gebäudereinigung,reinigung,Brandenburg,DE4,46,22,24,21,297405
+Gebäudereinigung,reinigung,Rheinland-Pfalz,DEB,41,16,25,13,334158
+Gebäudereinigung,reinigung,Schleswig-Holstein,DEF,33,11,22,13,417962
+Gebäudereinigung,reinigung,Mecklenburg-Vorpommern,DE8,32,19,13,23,261011
+Gebäudereinigung,reinigung,Hamburg,DE6,30,6,24,22,136136
+Gebäudereinigung,reinigung,Saarland,DEC,20,5,15,8,394053
+Gebäudereinigung,reinigung,Bremen,DE5,13,9,4,2,226932
+Sicherheit und Bewachung,sicherheit,Hessen,DE7,144,83,61,8,1032470
+Sicherheit und Bewachung,sicherheit,Nordrhein-Westfalen,DEA,80,35,45,33,1097921
+Sicherheit und Bewachung,sicherheit,Bayern,DE2,69,42,27,12,723020
+Sicherheit und Bewachung,sicherheit,Berlin,DE3,39,23,16,16,6501507
+Sicherheit und Bewachung,sicherheit,Baden-Württemberg,DE1,32,17,15,9,357450
+Sicherheit und Bewachung,sicherheit,Niedersachsen,DE9,31,22,9,16,1366164
+Sicherheit und Bewachung,sicherheit,Sachsen,DED,24,12,12,7,923000
+Sicherheit und Bewachung,sicherheit,Mecklenburg-Vorpommern,DE8,19,8,11,12,602523
+Sicherheit und Bewachung,sicherheit,Thüringen,DEG,18,11,7,9,1515139
+Sicherheit und Bewachung,sicherheit,Sachsen-Anhalt,DEE,17,10,7,5,1030226
+Sicherheit und Bewachung,sicherheit,Schleswig-Holstein,DEF,11,6,5,2,848360
+Sicherheit und Bewachung,sicherheit,Rheinland-Pfalz,DEB,9,3,6,1,320650
+Sicherheit und Bewachung,sicherheit,Brandenburg,DE4,9,5,4,5,966564

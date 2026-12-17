@@ -1,0 +1,72 @@
+energy_type,bundesland,last_delivery_year,contracts,green_or_renewable_in_title,median_term_months,contracts_with_value,median_value_eur
+electricity,Baden-Württemberg,2027,23,8,24,12,1294818
+electricity,Baden-Württemberg,2028,25,6,36,16,4811869
+electricity,Bayern,2027,87,28,24,60,1346476
+electricity,Bayern,2028,90,27,36,52,928559
+electricity,Berlin,2027,11,3,24,0,
+electricity,Berlin,2028,2,0,,0,
+electricity,Brandenburg,2027,19,5,24,7,839051
+electricity,Brandenburg,2028,17,2,24,3,724462
+electricity,Bremen,2027,2,1,,1,
+electricity,Bremen,2028,2,0,,0,
+electricity,Hamburg,2028,1,1,,0,
+electricity,Hessen,2027,22,4,24,7,2293841
+electricity,Hessen,2028,16,0,36,9,1609103
+electricity,Mecklenburg-Vorpommern,2027,24,1,24,4,478350
+electricity,Mecklenburg-Vorpommern,2028,14,2,36,7,430750
+electricity,Niedersachsen,2027,18,8,24,6,1845069
+electricity,Niedersachsen,2028,11,3,24,8,3525008
+electricity,Nordrhein-Westfalen,2027,43,8,24,14,1451927
+electricity,Nordrhein-Westfalen,2028,48,10,36,18,1089019
+electricity,Rheinland-Pfalz,2027,8,2,24,6,520041
+electricity,Rheinland-Pfalz,2028,12,4,36,6,6404912
+electricity,Saarland,2027,7,3,36,1,
+electricity,Saarland,2028,7,0,36,3,1312000
+electricity,Sachsen,2027,9,1,24,2,
+electricity,Sachsen,2028,7,1,24,3,826675
+electricity,Sachsen-Anhalt,2027,30,2,24,12,443253
+electricity,Sachsen-Anhalt,2028,21,0,24,13,830718
+electricity,Schleswig-Holstein,2027,29,0,24,2,
+electricity,Schleswig-Holstein,2028,22,4,24,7,993783
+electricity,Thüringen,2027,13,0,24,8,727144
+electricity,Thüringen,2028,14,2,24,4,399859
+electricity,not stated,2027,6,1,36,2,
+electricity,not stated,2028,4,0,36,2,
+heat,Baden-Württemberg,2028,1,0,,1,
+heat,Bayern,2027,1,0,,0,
+heat,Brandenburg,2028,1,0,,0,
+heat,Hessen,2028,1,0,,1,
+heat,Nordrhein-Westfalen,2028,1,0,,1,
+heat,Sachsen,2028,1,0,,0,
+heat,Sachsen-Anhalt,2028,1,0,,1,
+natural gas,Baden-Württemberg,2027,20,0,27,9,796019
+natural gas,Baden-Württemberg,2028,17,0,36,8,742727
+natural gas,Bayern,2027,38,0,24,18,581597
+natural gas,Bayern,2028,38,0,24,25,988732
+natural gas,Berlin,2027,3,0,36,0,
+natural gas,Berlin,2028,1,0,,1,
+natural gas,Brandenburg,2027,7,0,24,2,
+natural gas,Brandenburg,2028,16,0,36,2,
+natural gas,Hamburg,2027,1,0,,0,
+natural gas,Hessen,2027,16,0,24,5,900045
+natural gas,Hessen,2028,8,0,30,5,1584457
+natural gas,Mecklenburg-Vorpommern,2027,9,0,24,2,
+natural gas,Mecklenburg-Vorpommern,2028,8,0,36,4,138140
+natural gas,Niedersachsen,2027,14,0,24,5,955347
+natural gas,Niedersachsen,2028,3,0,24,3,1978982
+natural gas,Nordrhein-Westfalen,2027,43,1,24,10,1369872
+natural gas,Nordrhein-Westfalen,2028,30,0,36,14,1702404
+natural gas,Rheinland-Pfalz,2027,5,0,24,1,
+natural gas,Rheinland-Pfalz,2028,6,0,35,3,1654950
+natural gas,Saarland,2027,1,0,,0,
+natural gas,Saarland,2028,2,0,,2,
+natural gas,Sachsen,2027,3,0,24,3,729912
+natural gas,Sachsen,2028,5,0,36,2,
+natural gas,Sachsen-Anhalt,2027,12,0,24,5,252124
+natural gas,Sachsen-Anhalt,2028,9,0,24,6,312699
+natural gas,Schleswig-Holstein,2027,15,0,24,2,
+natural gas,Schleswig-Holstein,2028,19,0,24,8,580210
+natural gas,Thüringen,2027,6,0,18,3,209622
+natural gas,Thüringen,2028,2,0,,1,
+natural gas,not stated,2027,7,0,36,5,717997
+natural gas,not stated,2028,1,0,,1,

@@ -1,0 +1,66 @@
+service_type,bundesland,end_year,contracts,contracts_with_value,median_value_eur
+alarm monitoring,not stated,2027,1,0,
+guarding,Baden-Württemberg,2027,6,2,
+guarding,Baden-Württemberg,2028,5,2,
+guarding,Bayern,2027,19,1,
+guarding,Bayern,2028,12,0,
+guarding,Berlin,2027,5,0,
+guarding,Berlin,2028,3,1,
+guarding,Brandenburg,2028,2,0,
+guarding,Hamburg,2027,1,1,
+guarding,Hessen,2027,2,0,
+guarding,Hessen,2028,2,1,
+guarding,Mecklenburg-Vorpommern,2027,5,1,
+guarding,Mecklenburg-Vorpommern,2028,7,5,491766
+guarding,Niedersachsen,2027,8,3,1148728
+guarding,Niedersachsen,2028,4,1,
+guarding,Nordrhein-Westfalen,2027,11,4,983380
+guarding,Nordrhein-Westfalen,2028,15,6,1723777
+guarding,Rheinland-Pfalz,2027,2,0,
+guarding,Rheinland-Pfalz,2028,4,0,
+guarding,Sachsen,2027,5,3,150833
+guarding,Sachsen,2028,2,0,
+guarding,Sachsen-Anhalt,2027,4,0,
+guarding,Sachsen-Anhalt,2028,4,1,
+guarding,Schleswig-Holstein,2027,1,0,
+guarding,Schleswig-Holstein,2028,1,1,
+guarding,Thüringen,2027,4,1,
+guarding,Thüringen,2028,3,2,
+guarding,not stated,2027,1,1,
+guarding,not stated,2028,5,3,2315122
+security services (general),Baden-Württemberg,2027,11,3,315520
+security services (general),Baden-Württemberg,2028,10,1,
+security services (general),Bayern,2027,23,4,623698
+security services (general),Bayern,2028,15,5,400000
+security services (general),Berlin,2027,7,4,1238277
+security services (general),Berlin,2028,8,3,1403354
+security services (general),Brandenburg,2027,5,3,1021600
+security services (general),Brandenburg,2028,2,0,
+security services (general),Bremen,2027,2,0,
+security services (general),Bremen,2028,3,0,
+security services (general),Hamburg,2027,4,2,
+security services (general),Hessen,2027,12,3,715952
+security services (general),Hessen,2028,11,3,511259
+security services (general),Mecklenburg-Vorpommern,2027,3,1,
+security services (general),Mecklenburg-Vorpommern,2028,4,1,
+security services (general),Niedersachsen,2027,14,6,1323285
+security services (general),Niedersachsen,2028,5,3,286849
+security services (general),Nordrhein-Westfalen,2027,24,6,1100952
+security services (general),Nordrhein-Westfalen,2028,31,11,1438589
+security services (general),Rheinland-Pfalz,2027,1,0,
+security services (general),Rheinland-Pfalz,2028,2,0,
+security services (general),Saarland,2028,1,0,
+security services (general),Sachsen,2027,7,1,
+security services (general),Sachsen,2028,10,1,
+security services (general),Sachsen-Anhalt,2027,6,1,
+security services (general),Sachsen-Anhalt,2028,3,0,
+security services (general),Schleswig-Holstein,2027,5,1,
+security services (general),Schleswig-Holstein,2028,4,0,
+security services (general),Thüringen,2027,6,3,1515139
+security services (general),Thüringen,2028,4,2,
+security services (general),not stated,2027,5,2,
+security services (general),not stated,2028,8,2,
+surveillance,Hamburg,2028,1,0,
+surveillance,Hessen,2028,1,1,
+surveillance,Thüringen,2027,1,1,
+surveillance,not stated,2028,1,0,

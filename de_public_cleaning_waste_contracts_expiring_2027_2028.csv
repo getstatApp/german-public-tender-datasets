@@ -1,0 +1,268 @@
+segment,category,bundesland,end_year,contracts,contracts_with_value,median_value_eur
+cleaning,building and window cleaning,Baden-Württemberg,2027,34,8,488322
+cleaning,building and window cleaning,Baden-Württemberg,2028,45,13,602805
+cleaning,building and window cleaning,Bayern,2027,80,44,514818
+cleaning,building and window cleaning,Bayern,2028,70,31,378875
+cleaning,building and window cleaning,Berlin,2027,16,9,365544
+cleaning,building and window cleaning,Berlin,2028,60,33,1304522
+cleaning,building and window cleaning,Brandenburg,2027,12,4,483034
+cleaning,building and window cleaning,Brandenburg,2028,10,4,408374
+cleaning,building and window cleaning,Bremen,2027,8,0,
+cleaning,building and window cleaning,Bremen,2028,3,0,
+cleaning,building and window cleaning,Hamburg,2027,4,0,
+cleaning,building and window cleaning,Hamburg,2028,22,21,127395
+cleaning,building and window cleaning,Hessen,2027,103,6,265464
+cleaning,building and window cleaning,Hessen,2028,58,17,377750
+cleaning,building and window cleaning,Mecklenburg-Vorpommern,2027,15,12,163521
+cleaning,building and window cleaning,Mecklenburg-Vorpommern,2028,8,2,
+cleaning,building and window cleaning,Niedersachsen,2027,50,38,332930
+cleaning,building and window cleaning,Niedersachsen,2028,51,20,235099
+cleaning,building and window cleaning,Nordrhein-Westfalen,2027,56,26,379411
+cleaning,building and window cleaning,Nordrhein-Westfalen,2028,111,39,711798
+cleaning,building and window cleaning,Rheinland-Pfalz,2027,10,3,334158
+cleaning,building and window cleaning,Rheinland-Pfalz,2028,16,4,75862
+cleaning,building and window cleaning,Saarland,2027,3,1,
+cleaning,building and window cleaning,Saarland,2028,10,3,577859
+cleaning,building and window cleaning,Sachsen,2027,16,1,
+cleaning,building and window cleaning,Sachsen,2028,20,3,494083
+cleaning,building and window cleaning,Sachsen-Anhalt,2027,27,14,260702
+cleaning,building and window cleaning,Sachsen-Anhalt,2028,31,24,228678
+cleaning,building and window cleaning,Schleswig-Holstein,2027,9,2,
+cleaning,building and window cleaning,Schleswig-Holstein,2028,18,7,708596
+cleaning,building and window cleaning,Thüringen,2027,15,7,110874
+cleaning,building and window cleaning,Thüringen,2028,41,29,221636
+cleaning,building and window cleaning,not stated,2027,10,2,
+cleaning,building and window cleaning,not stated,2028,13,6,244624
+cleaning,cleaning services (general),Baden-Württemberg,2027,8,4,190399
+cleaning,cleaning services (general),Baden-Württemberg,2028,8,6,280494
+cleaning,cleaning services (general),Bayern,2027,15,3,1090956
+cleaning,cleaning services (general),Bayern,2028,22,8,310620
+cleaning,cleaning services (general),Berlin,2027,3,1,
+cleaning,cleaning services (general),Berlin,2028,3,1,
+cleaning,cleaning services (general),Brandenburg,2027,10,7,245773
+cleaning,cleaning services (general),Brandenburg,2028,12,4,376102
+cleaning,cleaning services (general),Bremen,2027,1,1,
+cleaning,cleaning services (general),Bremen,2028,1,1,
+cleaning,cleaning services (general),Hamburg,2027,2,0,
+cleaning,cleaning services (general),Hamburg,2028,2,1,
+cleaning,cleaning services (general),Hessen,2027,19,8,141357
+cleaning,cleaning services (general),Hessen,2028,17,3,346747
+cleaning,cleaning services (general),Mecklenburg-Vorpommern,2027,1,1,
+cleaning,cleaning services (general),Mecklenburg-Vorpommern,2028,4,4,616644
+cleaning,cleaning services (general),Niedersachsen,2027,8,4,539444
+cleaning,cleaning services (general),Niedersachsen,2028,12,9,283944
+cleaning,cleaning services (general),Nordrhein-Westfalen,2027,26,14,408158
+cleaning,cleaning services (general),Nordrhein-Westfalen,2028,15,8,419864
+cleaning,cleaning services (general),Rheinland-Pfalz,2027,5,2,
+cleaning,cleaning services (general),Rheinland-Pfalz,2028,9,4,853754
+cleaning,cleaning services (general),Saarland,2027,2,2,
+cleaning,cleaning services (general),Saarland,2028,5,2,
+cleaning,cleaning services (general),Sachsen,2027,13,6,161266
+cleaning,cleaning services (general),Sachsen,2028,6,5,318670
+cleaning,cleaning services (general),Sachsen-Anhalt,2027,3,0,
+cleaning,cleaning services (general),Sachsen-Anhalt,2028,6,2,
+cleaning,cleaning services (general),Schleswig-Holstein,2027,1,1,
+cleaning,cleaning services (general),Schleswig-Holstein,2028,4,2,
+cleaning,cleaning services (general),Thüringen,2027,3,3,197369
+cleaning,cleaning services (general),Thüringen,2028,1,1,
+cleaning,cleaning services (general),not stated,2027,5,3,1045628
+cleaning,cleaning services (general),not stated,2028,6,3,1380691
+cleaning,"office, school and equipment cleaning",Baden-Württemberg,2027,1,1,
+cleaning,"office, school and equipment cleaning",Baden-Württemberg,2028,1,0,
+cleaning,"office, school and equipment cleaning",Bayern,2027,4,3,696248
+cleaning,"office, school and equipment cleaning",Bayern,2028,6,5,222634
+cleaning,"office, school and equipment cleaning",Berlin,2027,2,1,
+cleaning,"office, school and equipment cleaning",Brandenburg,2028,2,2,
+cleaning,"office, school and equipment cleaning",Hessen,2027,2,1,
+cleaning,"office, school and equipment cleaning",Hessen,2028,8,4,338315
+cleaning,"office, school and equipment cleaning",Mecklenburg-Vorpommern,2027,3,2,
+cleaning,"office, school and equipment cleaning",Mecklenburg-Vorpommern,2028,2,2,
+cleaning,"office, school and equipment cleaning",Niedersachsen,2027,4,3,388484
+cleaning,"office, school and equipment cleaning",Niedersachsen,2028,4,1,
+cleaning,"office, school and equipment cleaning",Nordrhein-Westfalen,2027,3,2,
+cleaning,"office, school and equipment cleaning",Nordrhein-Westfalen,2028,2,1,
+cleaning,"office, school and equipment cleaning",Rheinland-Pfalz,2027,1,0,
+cleaning,"office, school and equipment cleaning",Saarland,2027,1,0,
+cleaning,"office, school and equipment cleaning",Sachsen,2027,3,1,
+cleaning,"office, school and equipment cleaning",Sachsen,2028,4,0,
+cleaning,"office, school and equipment cleaning",Sachsen-Anhalt,2028,3,3,328321
+cleaning,"office, school and equipment cleaning",Schleswig-Holstein,2027,1,1,
+cleaning,"office, school and equipment cleaning",Thüringen,2027,10,7,184970
+cleaning,"office, school and equipment cleaning",Thüringen,2028,3,3,470496
+cleaning,"office, school and equipment cleaning",not stated,2027,1,1,
+waste,"glass, metal and electronics",Baden-Württemberg,2027,5,1,
+waste,"glass, metal and electronics",Baden-Württemberg,2028,8,1,
+waste,"glass, metal and electronics",Bayern,2028,1,0,
+waste,"glass, metal and electronics",Hessen,2027,1,0,
+waste,"glass, metal and electronics",Hessen,2028,1,0,
+waste,"glass, metal and electronics",Nordrhein-Westfalen,2027,1,1,
+waste,"glass, metal and electronics",Nordrhein-Westfalen,2028,3,0,
+waste,"glass, metal and electronics",Rheinland-Pfalz,2028,1,0,
+waste,"glass, metal and electronics",Sachsen,2027,1,0,
+waste,"glass, metal and electronics",Schleswig-Holstein,2027,1,0,
+waste,"glass, metal and electronics",Schleswig-Holstein,2028,1,0,
+waste,"glass, metal and electronics",not stated,2027,2,1,
+waste,hospital and hazardous waste,Baden-Württemberg,2027,7,3,880000
+waste,hospital and hazardous waste,Baden-Württemberg,2028,2,0,
+waste,hospital and hazardous waste,Bayern,2027,1,0,
+waste,hospital and hazardous waste,Bayern,2028,1,0,
+waste,hospital and hazardous waste,Brandenburg,2028,2,1,
+waste,hospital and hazardous waste,Hessen,2028,2,1,
+waste,hospital and hazardous waste,Niedersachsen,2027,5,3,460273
+waste,hospital and hazardous waste,Niedersachsen,2028,3,2,
+waste,hospital and hazardous waste,Nordrhein-Westfalen,2027,2,0,
+waste,hospital and hazardous waste,Nordrhein-Westfalen,2028,5,0,
+waste,hospital and hazardous waste,Rheinland-Pfalz,2027,5,0,
+waste,hospital and hazardous waste,Rheinland-Pfalz,2028,2,1,
+waste,hospital and hazardous waste,Sachsen,2028,3,0,
+waste,hospital and hazardous waste,Sachsen-Anhalt,2028,3,0,
+waste,hospital and hazardous waste,Thüringen,2027,3,0,
+waste,hospital and hazardous waste,not stated,2028,1,0,
+waste,organic and green waste,Baden-Württemberg,2027,5,1,
+waste,organic and green waste,Baden-Württemberg,2028,9,0,
+waste,organic and green waste,Bayern,2027,2,1,
+waste,organic and green waste,Bayern,2028,9,2,
+waste,organic and green waste,Berlin,2028,1,0,
+waste,organic and green waste,Hamburg,2027,1,0,
+waste,organic and green waste,Hessen,2027,1,1,
+waste,organic and green waste,Hessen,2028,2,1,
+waste,organic and green waste,Mecklenburg-Vorpommern,2028,1,1,
+waste,organic and green waste,Niedersachsen,2027,1,1,
+waste,organic and green waste,Niedersachsen,2028,5,2,
+waste,organic and green waste,Nordrhein-Westfalen,2027,7,2,
+waste,organic and green waste,Nordrhein-Westfalen,2028,3,1,
+waste,organic and green waste,Rheinland-Pfalz,2027,1,0,
+waste,organic and green waste,Rheinland-Pfalz,2028,5,0,
+waste,organic and green waste,Saarland,2027,2,0,
+waste,organic and green waste,Sachsen-Anhalt,2028,1,0,
+waste,organic and green waste,Schleswig-Holstein,2028,1,0,
+waste,organic and green waste,Thüringen,2028,1,1,
+waste,organic and green waste,not stated,2027,2,1,
+waste,other or general waste services,Baden-Württemberg,2027,12,3,502003
+waste,other or general waste services,Baden-Württemberg,2028,20,2,
+waste,other or general waste services,Bayern,2027,27,4,230967
+waste,other or general waste services,Bayern,2028,43,8,399844
+waste,other or general waste services,Berlin,2027,11,0,
+waste,other or general waste services,Berlin,2028,6,0,
+waste,other or general waste services,Brandenburg,2027,3,1,
+waste,other or general waste services,Brandenburg,2028,4,3,355725
+waste,other or general waste services,Bremen,2028,1,1,
+waste,other or general waste services,Hamburg,2027,3,0,
+waste,other or general waste services,Hamburg,2028,7,6,21944
+waste,other or general waste services,Hessen,2027,6,2,
+waste,other or general waste services,Hessen,2028,11,1,
+waste,other or general waste services,Mecklenburg-Vorpommern,2027,2,1,
+waste,other or general waste services,Mecklenburg-Vorpommern,2028,1,0,
+waste,other or general waste services,Niedersachsen,2027,8,1,
+waste,other or general waste services,Niedersachsen,2028,9,3,348570
+waste,other or general waste services,Nordrhein-Westfalen,2027,24,4,491360
+waste,other or general waste services,Nordrhein-Westfalen,2028,22,3,632330
+waste,other or general waste services,Rheinland-Pfalz,2027,12,3,426432
+waste,other or general waste services,Rheinland-Pfalz,2028,12,2,
+waste,other or general waste services,Saarland,2027,2,1,
+waste,other or general waste services,Saarland,2028,2,1,
+waste,other or general waste services,Sachsen,2027,6,1,
+waste,other or general waste services,Sachsen,2028,6,3,267750
+waste,other or general waste services,Sachsen-Anhalt,2027,4,1,
+waste,other or general waste services,Sachsen-Anhalt,2028,14,3,739407
+waste,other or general waste services,Schleswig-Holstein,2027,2,0,
+waste,other or general waste services,Schleswig-Holstein,2028,3,1,
+waste,other or general waste services,Thüringen,2027,4,1,
+waste,other or general waste services,Thüringen,2028,4,2,
+waste,other or general waste services,not stated,2027,4,0,
+waste,other or general waste services,not stated,2028,1,0,
+waste,paper and cardboard,Baden-Württemberg,2027,6,1,
+waste,paper and cardboard,Baden-Württemberg,2028,6,1,
+waste,paper and cardboard,Bayern,2027,8,3,492420
+waste,paper and cardboard,Bayern,2028,8,1,
+waste,paper and cardboard,Berlin,2028,2,0,
+waste,paper and cardboard,Brandenburg,2027,3,0,
+waste,paper and cardboard,Brandenburg,2028,2,1,
+waste,paper and cardboard,Bremen,2028,1,0,
+waste,paper and cardboard,Hamburg,2027,1,0,
+waste,paper and cardboard,Hessen,2027,5,0,
+waste,paper and cardboard,Hessen,2028,4,0,
+waste,paper and cardboard,Niedersachsen,2027,5,2,
+waste,paper and cardboard,Niedersachsen,2028,3,3,3400000
+waste,paper and cardboard,Nordrhein-Westfalen,2027,10,1,
+waste,paper and cardboard,Nordrhein-Westfalen,2028,9,3,800000
+waste,paper and cardboard,Rheinland-Pfalz,2027,4,0,
+waste,paper and cardboard,Rheinland-Pfalz,2028,1,1,
+waste,paper and cardboard,Saarland,2027,1,0,
+waste,paper and cardboard,Sachsen,2027,1,0,
+waste,paper and cardboard,Sachsen-Anhalt,2028,4,0,
+waste,paper and cardboard,Schleswig-Holstein,2027,2,0,
+waste,paper and cardboard,Thüringen,2027,1,0,
+waste,paper and cardboard,not stated,2027,1,0,
+waste,paper and cardboard,not stated,2028,1,1,
+waste,"residual, bulky and commercial waste",Baden-Württemberg,2027,5,0,
+waste,"residual, bulky and commercial waste",Baden-Württemberg,2028,5,2,
+waste,"residual, bulky and commercial waste",Bayern,2027,5,2,
+waste,"residual, bulky and commercial waste",Bayern,2028,2,0,
+waste,"residual, bulky and commercial waste",Berlin,2027,1,0,
+waste,"residual, bulky and commercial waste",Berlin,2028,2,0,
+waste,"residual, bulky and commercial waste",Brandenburg,2027,3,0,
+waste,"residual, bulky and commercial waste",Hamburg,2028,1,0,
+waste,"residual, bulky and commercial waste",Hessen,2028,2,1,
+waste,"residual, bulky and commercial waste",Mecklenburg-Vorpommern,2028,1,0,
+waste,"residual, bulky and commercial waste",Niedersachsen,2028,2,0,
+waste,"residual, bulky and commercial waste",Nordrhein-Westfalen,2027,1,0,
+waste,"residual, bulky and commercial waste",Nordrhein-Westfalen,2028,2,0,
+waste,"residual, bulky and commercial waste",Rheinland-Pfalz,2028,1,1,
+waste,"residual, bulky and commercial waste",Sachsen,2027,2,0,
+waste,"residual, bulky and commercial waste",Sachsen,2028,2,1,
+waste,"residual, bulky and commercial waste",Thüringen,2028,1,1,
+waste,"residual, bulky and commercial waste",not stated,2027,1,0,
+waste,"residual, bulky and commercial waste",not stated,2028,1,0,
+waste,sewage sludge,Baden-Württemberg,2027,6,3,831728
+waste,sewage sludge,Baden-Württemberg,2028,7,4,514750
+waste,sewage sludge,Bayern,2027,4,1,
+waste,sewage sludge,Bayern,2028,3,1,
+waste,sewage sludge,Brandenburg,2027,1,1,
+waste,sewage sludge,Hamburg,2028,2,0,
+waste,sewage sludge,Hessen,2027,3,0,
+waste,sewage sludge,Hessen,2028,2,1,
+waste,sewage sludge,Mecklenburg-Vorpommern,2028,1,0,
+waste,sewage sludge,Niedersachsen,2027,6,3,728000
+waste,sewage sludge,Niedersachsen,2028,4,2,
+waste,sewage sludge,Nordrhein-Westfalen,2027,3,0,
+waste,sewage sludge,Nordrhein-Westfalen,2028,5,3,731824
+waste,sewage sludge,Rheinland-Pfalz,2027,1,1,
+waste,sewage sludge,Saarland,2027,1,0,
+waste,sewage sludge,Saarland,2028,1,0,
+waste,sewage sludge,Sachsen,2028,4,3,755270
+waste,sewage sludge,Sachsen-Anhalt,2027,2,1,
+waste,sewage sludge,Sachsen-Anhalt,2028,2,1,
+waste,sewage sludge,Schleswig-Holstein,2028,1,1,
+waste,sewage sludge,Thüringen,2027,3,1,
+waste,sewage sludge,Thüringen,2028,2,2,
+waste,sewage sludge,not stated,2028,1,1,
+waste,soil and construction waste,Baden-Württemberg,2027,1,0,
+waste,soil and construction waste,Baden-Württemberg,2028,1,0,
+waste,soil and construction waste,Bayern,2027,1,0,
+waste,soil and construction waste,Bayern,2028,1,1,
+waste,soil and construction waste,Berlin,2027,1,0,
+waste,soil and construction waste,Berlin,2028,1,1,
+waste,soil and construction waste,Hamburg,2027,1,1,
+waste,soil and construction waste,Hessen,2027,2,1,
+waste,soil and construction waste,Hessen,2028,1,0,
+waste,soil and construction waste,Nordrhein-Westfalen,2027,3,0,
+waste,soil and construction waste,Nordrhein-Westfalen,2028,1,0,
+waste,soil and construction waste,Rheinland-Pfalz,2028,1,0,
+waste,soil and construction waste,Sachsen,2027,1,0,
+waste,soil and construction waste,Schleswig-Holstein,2027,1,0,
+waste,soil and construction waste,Schleswig-Holstein,2028,2,0,
+waste,wood,Baden-Württemberg,2027,2,0,
+waste,wood,Baden-Württemberg,2028,5,0,
+waste,wood,Bayern,2027,1,1,
+waste,wood,Bayern,2028,3,0,
+waste,wood,Berlin,2027,1,0,
+waste,wood,Niedersachsen,2027,4,1,
+waste,wood,Nordrhein-Westfalen,2028,1,0,
+waste,wood,Rheinland-Pfalz,2028,1,0,
+waste,wood,Saarland,2027,1,0,
+waste,wood,Saarland,2028,1,0,
+waste,wood,Sachsen,2027,1,0,
+waste,wood,Sachsen-Anhalt,2028,1,0,
+waste,wood,Schleswig-Holstein,2028,1,0,
+waste,wood,not stated,2027,1,1,
